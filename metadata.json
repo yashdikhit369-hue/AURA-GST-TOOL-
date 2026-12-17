@@ -1,0 +1,6 @@
+{
+  "name": "AURA GST RECONCILIATION",
+  "description": "GSTR-2B and GSTR-1 Notes-Only JSON to Excel Reconciliation Tool (SGAP & CO. · Partner: CA AMIT TYAGI · Created by YASH DIKHIT).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
